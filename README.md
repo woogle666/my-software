@@ -1,84 +1,124 @@
-# My Software
+<div align="center">
 
-> 面向 Windows 的个人桌面软件发布仓库，收录系统维护、硬件监控、屏幕录制、数据恢复与文本处理等实用工具。
+# Woogle · Windows 工具箱
 
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4?logo=windows)](https://github.com/woogle666/my-software/releases)
-[![Latest Release](https://img.shields.io/github/v/release/woogle666/my-software?display_name=tag&sort=semver)](https://github.com/woogle666/my-software/releases)
-[![Downloads](https://img.shields.io/github/downloads/woogle666/my-software/total)](https://github.com/woogle666/my-software/releases)
+**清理系统盘 · 录制屏幕 · 恢复文件 · 整理文本 · 监控硬件**
 
-本仓库主要用于发布 Windows 软件安装包并维护版本记录。请从 [Releases](https://github.com/woogle666/my-software/releases) 获取软件，并在下载前阅读对应版本说明。
+[![Windows](https://img.shields.io/badge/Windows-桌面工具-0969DA?style=flat-square)](https://github.com/woogle666/my-software/releases)
+[![Downloads](https://img.shields.io/github/downloads/woogle666/my-software/total?style=flat-square&label=总下载量&color=16856b)](https://github.com/woogle666/my-software/releases)
 
-## 软件目录
+[所有版本](https://github.com/woogle666/my-software/releases)　·　[使用帮助](#使用帮助)　·　[反馈问题](https://github.com/woogle666/my-software/issues)
 
-| 软件 | 版本 | 用途 | 获取 |
-| --- | --- | --- | --- |
-| 番茄小说原文拉取器 | `V1.2.2` | 原文拉取与整理 | [版本说明与下载](https://github.com/woogle666/my-software/releases/tag/V1.2.2) |
-| MagicRecorder 神奇录屏 | `V1.2.1` | Windows 屏幕录制 | [版本说明与下载](https://github.com/woogle666/my-software/releases/tag/V1.2.1) |
-| PHOENIX 硬盘数据恢复 | `V1.2` | 误删数据恢复与底层扇区扫描 | [版本说明与下载](https://github.com/woogle666/my-software/releases/tag/V1.2) |
-| PC Monitor | `V1.1` | 查看 CPU、GPU、内存占用率与温度 | [版本说明（当前暂无附件）](https://github.com/woogle666/my-software/releases/tag/V1.1) |
-| C 盘垃圾清理 | `v1.0.0` | 清理临时文件与常见缓存 | [版本说明与下载](https://github.com/woogle666/my-software/releases/tag/v1.0.0) |
+</div>
 
-> 版本号、支持平台和文件名以各 Release 页面为准；不同软件的系统兼容性可能不同。
+## 选择你要做的事
 
-## 软件预览
+| 我想… | 软件 | 版本说明 | 下载 |
+| :--- | :--- | :--- | :--- |
+| [清理 C 盘](#清理-c-盘) | C 盘垃圾清理 | [v1.0.0](https://github.com/woogle666/my-software/releases/tag/v1.0.0) | [**↓ EXE** · 0.4 MB](https://github.com/woogle666/my-software/releases/download/v1.0.0/C.exe) |
+| [录制屏幕](#录制屏幕) | MagicRecorder 神奇录屏 | [V1.2.1](https://github.com/woogle666/my-software/releases/tag/V1.2.1) | [**↓ EXE** · 98.3 MB](https://github.com/woogle666/my-software/releases/download/V1.2.1/MagicRecorder.exe) |
+| [找回误删文件](#找回误删文件) | PHOENIX 硬盘数据恢复 | [V1.2](https://github.com/woogle666/my-software/releases/tag/V1.2) | [**↓ ZIP** · 92.6 MB](https://github.com/woogle666/my-software/releases/download/V1.2/PHOENIX-win32-x64.zip) |
+| [整理小说为 TXT](#整理小说为-txt) | 番茄小说原文拉取器 | [V1.2.2](https://github.com/woogle666/my-software/releases/tag/V1.2.2) | [**↓ EXE** · 4.5 MB](https://github.com/woogle666/my-software/releases/download/V1.2.2/-win7-win11.exe) |
+| [查看硬件负载](#查看硬件负载) | PC Monitor | [V1.1](https://github.com/woogle666/my-software/releases/tag/V1.1) | 暂无附件 |
 
-<details>
-<summary><strong>番茄小说原文拉取器</strong></summary>
-<br>
-<img src="https://github.com/user-attachments/assets/9f26636b-5766-4512-a045-fb4b346104a2" alt="番茄小说原文拉取器界面" width="720">
-</details>
+点击左侧任务查看教程，点击右侧文件直接下载。每款软件独立更新，版本号只适用于同一款工具。
 
-<details>
-<summary><strong>MagicRecorder 神奇录屏</strong></summary>
-<br>
-<img src="https://github.com/user-attachments/assets/6d1857e6-3a32-46e2-b20c-56bdcad2bcb9" alt="MagicRecorder 神奇录屏界面" width="420">
-</details>
+## 清理 C 盘
 
-<details>
-<summary><strong>PHOENIX 硬盘数据恢复</strong></summary>
-<br>
-<img src="https://github.com/user-attachments/assets/91854127-6acd-4250-a9b9-b0c061ebcbd5" alt="PHOENIX 硬盘数据恢复界面" width="720">
-</details>
+**C 盘垃圾清理**　·　[v1.0.0](https://github.com/woogle666/my-software/releases/tag/v1.0.0)
+
+临时文件和缓存占满了系统盘？先看清每项内容，再决定删哪些。
+
+1. 支持 Windows 7–11（32 / 64 位）。关闭正在使用的程序，备份重要文件。
+2. 逐项检查缓存和临时文件，取消勾选不确定的项目。
+3. 点击 **清理选中项**，完成后在资源管理器中查看 C 盘剩余空间。
 
 <details>
-<summary><strong>PC Monitor</strong></summary>
-<br>
-<img src="https://github.com/user-attachments/assets/0fe6716e-d2f6-4d4c-886f-a759a9424382" alt="PC Monitor 界面" width="560">
+<summary>查看C 盘垃圾清理界面</summary>
+
+<img src="https://github.com/user-attachments/assets/beef5f3c-6308-4f91-9266-60225cb57787" alt="C 盘垃圾清理操作界面" width="680">
+
 </details>
+
+## 录制屏幕
+
+**MagicRecorder 神奇录屏**　·　[V1.2.1](https://github.com/woogle666/my-software/releases/tag/V1.2.1)
+
+只想录一个应用？选「窗口」就能把桌面上的其他内容留在画面外。
+
+1. 按需要选择 **全屏、区域或窗口**，确认录制范围。
+2. 设置帧率、画质和输出路径。第一次使用建议先试录 10 秒。
+3. 点击红色录制键开始，停止后打开输出文件夹，回放检查画面。
 
 <details>
-<summary><strong>C 盘垃圾清理</strong></summary>
-<br>
-<img src="https://github.com/user-attachments/assets/beef5f3c-6308-4f91-9266-60225cb57787" alt="C 盘垃圾清理界面" width="640">
+<summary>查看MagicRecorder 神奇录屏界面</summary>
+
+<img src="https://github.com/user-attachments/assets/6d1857e6-3a32-46e2-b20c-56bdcad2bcb9" alt="MagicRecorder 神奇录屏操作界面" width="360">
+
 </details>
 
-## 下载与使用
+## 找回误删文件
 
-1. 打开目标软件的版本说明页面。
-2. 在页面底部的 **Assets** 区域下载对应的 `.exe` 或 `.zip` 文件。
-3. 如果下载的是压缩包，请先完整解压，再运行其中的程序。
-4. 涉及系统清理或磁盘恢复操作前，请先备份重要数据。
+**PHOENIX 硬盘数据恢复**　·　[V1.2](https://github.com/woogle666/my-software/releases/tag/V1.2)
 
-## 使用与安全提示
+> **注意**　先停止向原盘写入数据。请把软件和恢复出的文件都放在另一块物理磁盘上。
 
-- 请仅处理您有权访问的数据与内容，并遵守相关法律、平台规则及版权要求。
-- 使用磁盘恢复工具时，请立即停止向源磁盘写入新数据，并将恢复结果保存到其他磁盘。
-- 系统清理效果会因 Windows 版本和使用环境而异，执行前请确认待清理项目。
-- 建议只从本仓库的 Release 页面下载，避免使用来源不明的二次分发文件。
+1. 在另一块磁盘上解压主程序，选中丢失文件所在的设备或分区。
+2. 先做 **快速扫描**。没有找到目标时，再尝试深度扫描或扇区扫描。
+3. 选择要恢复的文件，另存到其他磁盘并打开验证。扫描无法保证找回所有文件。
 
-## 问题反馈
+<details>
+<summary>查看PHOENIX 硬盘数据恢复界面</summary>
 
-发现问题或有功能建议，请提交 [Issue](https://github.com/woogle666/my-software/issues)。反馈时请尽量提供：
+<img src="https://github.com/user-attachments/assets/91854127-6acd-4250-a9b9-b0c061ebcbd5" alt="PHOENIX 硬盘数据恢复操作界面" width="680">
 
-- 软件名称与版本；
-- Windows 版本及系统架构；
-- 问题现象与复现步骤；
-- 必要的截图或日志（请先移除隐私信息）。
+</details>
 
-## 许可说明
+## 整理小说为 TXT
 
-本仓库目前未包含开源许可证。软件的使用、复制、修改与再分发权限，以作者发布的许可说明为准。
+**番茄小说原文拉取器**　·　[V1.2.2](https://github.com/woogle666/my-software/releases/tag/V1.2.2)
+
+手里只有分享链接或书名，也能查找作品并整理成 TXT 文件。
+
+1. 仅处理有权下载的内容，遵守平台规则和版权要求。
+2. 输入书名、Book ID 或分享链接，点击 **搜索/下载**，核对目标作品。
+3. 完成后点击 **打开保存目录** 查看 TXT 文件。授权要求以软件内提示为准。
+
+<details>
+<summary>查看番茄小说原文拉取器界面</summary>
+
+<img src="https://github.com/user-attachments/assets/9f26636b-5766-4512-a045-fb4b346104a2" alt="番茄小说原文拉取器操作界面" width="680">
+
+</details>
+
+## 查看硬件负载
+
+**PC Monitor**　·　[V1.1](https://github.com/woogle666/my-software/releases/tag/V1.1)
+
+电脑卡顿时，把 CPU、显卡和内存占用率放在一起看，更容易判断该从哪里排查。
+
+1. 当前版本没有安装包。已安装的用户可先记录空闲时的占用率和温度。
+2. 打开平时容易卡顿的应用，观察 CPU、内存、核显和独显的变化。
+3. 对照 CPU 和独显温度，记录卡顿时持续偏高的指标。
+
+<details>
+<summary>查看PC Monitor界面</summary>
+
+<img src="https://github.com/user-attachments/assets/0fe6716e-d2f6-4d4c-886f-a759a9424382" alt="PC Monitor操作界面" width="680">
+
+</details>
+
+## 使用帮助
+
+**在 GitHub 哪里下载？**  
+点击表格中的版本号，展开 **Assets**，选择对应的 EXE 或 ZIP。请勿把 GitHub 自动生成的 Source code 压缩包当作软件安装包。
+
+**下载后怎么打开？**  
+确认来源和系统兼容性后运行 EXE。ZIP 请先完整解压，保留同目录的配套文件。遇到系统安全警告时，请先核实文件来源和签名。
+
+**遇到问题？**  
+[提交反馈](https://github.com/woogle666/my-software/issues) 时请写明软件名称、版本、Windows 版本、操作步骤和实际结果。附图或日志前请遮挡个人信息。
 
 ---
 
-如果这些工具对你有帮助，欢迎通过 Issue 提交反馈，让后续版本更稳定、更实用。
+本仓库用于分发 Windows 软件和记录版本，未附开源许可证。使用、复制、修改及再分发权限以作者的许可说明为准。
