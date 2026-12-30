@@ -50,4 +50,4 @@
 - **路口领航**　安装包没有预置在线服务。需自行配置可信 HTTPS 代理和已授权的百度服务。同意并开启后会向代理发送精确位置、速度、定位精度、时间、航向、通行方向与随机会话编号。离开页面停止查询。通行以现场信号灯为准。
 - **声音**　不申请麦克风权限。锁车音效仅支持手动试听，无法替换原车蜂鸣器。车外播放能力取决于设备，尚未实车验证。
 
-[返回软件合集](../../README.md) · [反馈问题](https://github.com/woogle666/my-software/issues) · [录音作者与改编说明](credits.md)
+[返回软件合集](../../README.md) · [反馈问题](https://github.com/woogle666/my-software/issues) · [录音作者与改编说明](credits.md) · [加入 QQ 群 1139684747](https://github.com/woogle666/my-software#github-开发交流)

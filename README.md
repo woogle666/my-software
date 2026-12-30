@@ -8,7 +8,7 @@
 [![Windows](https://img.shields.io/badge/Windows-桌面工具-0969DA?style=flat-square)](https://github.com/woogle666/my-software/releases)
 [![Downloads](https://img.shields.io/github/downloads/woogle666/my-software/total?style=flat-square&label=总下载量&color=16856b)](https://github.com/woogle666/my-software/releases)
 
-[所有版本](https://github.com/woogle666/my-software/releases)　·　[使用帮助](#使用帮助)　·　[反馈问题](https://github.com/woogle666/my-software/issues)
+[加入 QQ 群 · 1139684747](#github-开发交流)　·　[所有版本](https://github.com/woogle666/my-software/releases)　·　[使用帮助](#使用帮助)　·　[反馈问题](https://github.com/woogle666/my-software/issues)
 
 </div>
 
@@ -25,8 +25,6 @@
 | 车速联动 | 驾驶座舱 |
 | :---: | :---: |
 | ![车速联动](android/honda-toolbox/drive.png) | ![座舱仪表](android/honda-toolbox/cockpit.png) |
-
-界面示例来自 2.0.0，尚未实车测试。请停车后操作。
 
 ## Windows · 按用途选工具
 
@@ -124,6 +122,18 @@
 <img src="https://github.com/user-attachments/assets/0fe6716e-d2f6-4d4c-886f-a759a9424382" alt="PC Monitor操作界面" width="680">
 
 </details>
+
+## GitHub 开发交流
+
+<div align="center">
+
+**QQ 群　1139684747**
+
+<img src="assets/qq-group.png" width="300" alt="GitHub 开发交流 QQ 群 1139684747 加群二维码">
+
+用 QQ 扫码入群，或搜索群号 <code>1139684747</code>。欢迎交流软件用法、反馈问题和分享开发经验。
+
+</div>
 
 ## 使用帮助
 
