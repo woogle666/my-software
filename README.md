@@ -1,9 +1,10 @@
 <div align="center">
 
-# Woogle · Windows 工具箱
+# Woogle · 软件工具箱
 
-**清理系统盘 · 录制屏幕 · 恢复文件 · 整理文本 · 监控硬件**
+**模拟引擎声浪 · 清理系统盘 · 录制屏幕 · 恢复文件 · 整理文本 · 监控硬件**
 
+[![Android](https://img.shields.io/badge/Android-6.0%2B-16856b?style=flat-square)](android\honda-toolbox/)
 [![Windows](https://img.shields.io/badge/Windows-桌面工具-0969DA?style=flat-square)](https://github.com/woogle666/my-software/releases)
 [![Downloads](https://img.shields.io/github/downloads/woogle666/my-software/total?style=flat-square&label=总下载量&color=16856b)](https://github.com/woogle666/my-software/releases)
 
@@ -11,7 +12,19 @@
 
 </div>
 
-## 选择你要做的事
+## Android · 本田超级工具箱
+
+**2.0.1　｜　Android 6.0+　｜　个人测试版**
+
+从怠速到六挡，拖动滑杆就能听见升挡时的声浪变化。55 款车型可选，6 款加入实车录音，其余 49 款使用合成声浪。
+
+[**下载 APK · 3.2 MB**](https://github.com/woogle666/my-software/releases/download/honda-v2.0.1/Honda-Super-Toolbox-2.0.1.apk)　 ·　 [安装与使用教程](android\honda-toolbox/)　 ·　 [版本说明](https://github.com/woogle666/my-software/releases/tag/honda-v2.0.1)
+
+[![本田超级工具箱座舱仪表](android\honda-toolbox/cockpit.png)](android\honda-toolbox/)
+
+界面示例来自 2.0.0，尚未实车测试。请停车后操作。
+
+## Windows · 按用途选工具
 
 | 我想… | 软件 | 版本说明 | 下载 |
 | :--- | :--- | :--- | :--- |
@@ -111,14 +124,14 @@
 ## 使用帮助
 
 **在 GitHub 哪里下载？**  
-点击表格中的版本号，展开 **Assets**，选择对应的 EXE 或 ZIP。请勿把 GitHub 自动生成的 Source code 压缩包当作软件安装包。
+点击表格中的版本号，展开 **Assets**，选择对应的 APK、EXE 或 ZIP。请勿把 GitHub 自动生成的 Source code 压缩包当作软件安装包。
 
 **下载后怎么打开？**  
-确认来源和系统兼容性后运行 EXE。ZIP 请先完整解压，保留同目录的配套文件。遇到系统安全警告时，请先核实文件来源和签名。
+安卓用户请查看[安装教程](android/honda-toolbox/)。Windows 用户确认来源和系统兼容性后运行 EXE。ZIP 请先完整解压，保留同目录的配套文件。遇到系统安全警告时，请先核实文件来源和签名。
 
 **遇到问题？**  
-[提交反馈](https://github.com/woogle666/my-software/issues) 时请写明软件名称、版本、Windows 版本、操作步骤和实际结果。附图或日志前请遮挡个人信息。
+[提交反馈](https://github.com/woogle666/my-software/issues) 时请写明软件名称、版本、系统版本、操作步骤和实际结果。附图或日志前请遮挡个人信息。
 
 ---
 
-本仓库用于分发 Windows 软件和记录版本，未附开源许可证。使用、复制、修改及再分发权限以作者的许可说明为准。
+本仓库用于分发 Android 和 Windows 软件和记录版本，未附开源许可证。使用、复制、修改及再分发权限以作者的许可说明为准。
