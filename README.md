@@ -4,7 +4,7 @@
 
 **模拟引擎声浪 · 清理系统盘 · 录制屏幕 · 恢复文件 · 整理文本 · 监控硬件**
 
-[![Android](https://img.shields.io/badge/Android-6.0%2B-16856b?style=flat-square)](android\honda-toolbox/)
+[![Android](https://img.shields.io/badge/Android-6.0%2B-16856b?style=flat-square)](android/honda-toolbox/)
 [![Windows](https://img.shields.io/badge/Windows-桌面工具-0969DA?style=flat-square)](https://github.com/woogle666/my-software/releases)
 [![Downloads](https://img.shields.io/github/downloads/woogle666/my-software/total?style=flat-square&label=总下载量&color=16856b)](https://github.com/woogle666/my-software/releases)
 
@@ -18,9 +18,13 @@
 
 从怠速到六挡，拖动滑杆就能听见升挡时的声浪变化。55 款车型可选，6 款加入实车录音，其余 49 款使用合成声浪。
 
-[**下载 APK · 3.2 MB**](https://github.com/woogle666/my-software/releases/download/honda-v2.0.1/Honda-Super-Toolbox-2.0.1.apk)　 ·　 [安装与使用教程](android\honda-toolbox/)　 ·　 [版本说明](https://github.com/woogle666/my-software/releases/tag/honda-v2.0.1)
+[**下载 APK · 3.2 MB**](https://github.com/woogle666/my-software/releases/download/honda-v2.0.1/Honda-Super-Toolbox-2.0.1.apk)　 ·　 [安装与使用教程](android/honda-toolbox/)　 ·　 [版本说明](https://github.com/woogle666/my-software/releases/tag/honda-v2.0.1)
 
-[![本田超级工具箱座舱仪表](android\honda-toolbox/cockpit.png)](android\honda-toolbox/)
+![剪刀门展开效果](android/honda-toolbox/doors.png)
+
+| 车速联动 | 驾驶座舱 |
+| :---: | :---: |
+| ![车速联动](android/honda-toolbox/drive.png) | ![座舱仪表](android/honda-toolbox/cockpit.png) |
 
 界面示例来自 2.0.0，尚未实车测试。请停车后操作。
 
