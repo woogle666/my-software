@@ -2,7 +2,7 @@
 
 # Woogle · 软件工具箱
 
-**模拟引擎声浪 · 清理系统盘 · 录制屏幕 · 恢复文件 · 整理文本 · 监控硬件**
+**离线路口领航 · 3D 车库 · 清理系统盘 · 录制屏幕 · 恢复文件 · 整理文本 · 监控硬件**
 
 [![Android](https://img.shields.io/badge/Android-6.0%2B-16856b?style=flat-square)](android/honda-toolbox/)
 [![Windows](https://img.shields.io/badge/Windows-桌面工具-0969DA?style=flat-square)](https://github.com/woogle666/my-software/releases)
@@ -14,17 +14,13 @@
 
 ## Android · 本田超级工具箱
 
-**2.0.1　｜　Android 6.0+　｜　个人测试版**
+**2.4.0　｜　Android 6.0+　｜　个人测试版**
 
-从怠速到六挡，拖动滑杆就能听见升挡时的声浪变化。55 款车型可选，6 款加入实车录音，其余 49 款使用合成声浪。
+[**下载 APK · 22.6 MB**](https://github.com/woogle666/my-software/releases/download/honda-v2.4.0/Honda-Super-Toolbox-2.4.0.apk)　·　[安装与使用教程](https://github.com/woogle666/my-software/tree/main/android/honda-toolbox)　·　[版本说明](https://github.com/woogle666/my-software/releases/tag/honda-v2.4.0)
 
-[**下载 APK · 3.2 MB**](https://github.com/woogle666/my-software/releases/download/honda-v2.0.1/Honda-Super-Toolbox-2.0.1.apk)　 ·　 [安装与使用教程](android/honda-toolbox/)　 ·　 [版本说明](https://github.com/woogle666/my-software/releases/tag/honda-v2.0.1)
+**离线路口领航**内置 94,343 个信号灯点位，无需账号或代理。打开 **3D 车库**，从 55 款车型中选一辆，旋转车身、打开前门，或进入座舱体验随车速变化的声浪。
 
-![剪刀门展开效果](android/honda-toolbox/doors.png)
-
-| 车速联动 | 驾驶座舱 |
-| :---: | :---: |
-| ![车速联动](android/honda-toolbox/drive.png) | ![座舱仪表](android/honda-toolbox/cockpit.png) |
+![488 Pista 外观与座舱 · Android 模拟器](android/honda-toolbox/v2.4.0/garage.jpg)
 
 ## Windows · 按用途选工具
 

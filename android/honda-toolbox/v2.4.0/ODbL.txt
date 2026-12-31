@@ -1,0 +1,8 @@
+信号灯点位 © OpenStreetMap 贡献者
+https://www.openstreetmap.org/copyright
+点位库按 Open Database License 1.0（ODbL）提供
+https://opendatacommons.org/licenses/odbl/1-0/
+
+中国区域内标注 highway=traffic_signals 的节点，由 Overpass API 离线提取、坐标去重并按纬度排序。快照中有 94,343 个不同坐标。同一路口可能包含多组信号灯，也有路口没有标注。点位不含灯色、绿灯周期、读秒或车道信息。地图仅供个人参考。
+
+数据文件位于 APK 内 assets/guide/signals.bin。前 4 字节为 ASCII OSM1，接下来的大端 32 位整数为记录数。之后每条记录依次用两个大端有符号 32 位整数存储 WGS84 纬度与经度，单位为千万分之一度。衍生点位数据与应用代码的许可相互独立。
