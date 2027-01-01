@@ -14,13 +14,15 @@
 
 ## Android · 本田超级工具箱
 
-**2.4.0　｜　Android 6.0+　｜　个人测试版**
+**V2.7.0　｜　Android 6.0+　｜　个人测试版**
 
-[**下载 APK · 22.6 MB**](https://github.com/woogle666/my-software/releases/download/honda-v2.4.0/Honda-Super-Toolbox-2.4.0.apk)　·　[安装与使用教程](https://github.com/woogle666/my-software/tree/main/android/honda-toolbox)　·　[版本说明](https://github.com/woogle666/my-software/releases/tag/honda-v2.4.0)
+[**下载 APK · 24.7 MB**](https://github.com/woogle666/my-software/releases/download/honda-v2.7.0/Honda-Super-Toolbox-2.7.0.apk)　·　[安装与使用教程](https://github.com/woogle666/my-software/tree/main/android/honda-toolbox)　·　[版本说明](https://github.com/woogle666/my-software/releases/tag/honda-v2.7.0)
 
-**离线路口领航**内置 94,343 个信号灯点位，无需账号或代理。打开 **3D 车库**，从 55 款车型中选一辆，旋转车身、打开前门，或进入座舱体验随车速变化的声浪。
+**57 款车型 · 8 款实车录音 · 7 项 GPS 测速**。在日产 GT-R R35 和 Skyline GT-R R34 之间切换，听两代车的声浪，或进入右舵座舱观察模拟换挡。
 
-![488 Pista 外观与座舱 · Android 模拟器](android/honda-toolbox/v2.4.0/garage.jpg)
+> **播放前先调低系统媒体音量。** 声浪音量和随速音量默认均为 100%。首次升级时，旧版保存的 30% 会改为 100%，其他音量值保留。
+
+![GPS 车速刻度与声浪音量](android/honda-toolbox/v2.7.0/gps.jpg)
 
 ## Windows · 按用途选工具
 

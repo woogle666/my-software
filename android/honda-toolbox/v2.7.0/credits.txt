@@ -1,0 +1,182 @@
+本田超级工具箱 2.7.0  ·  版权来自 Git woogle666
+
+Ferrari 458 Italia
+原始模型作者 vicent091036
+原作地址 https://sketchfab.com/3d-models/ferrari-458-italia-57bf6cc56931426e87494f554df1dab6
+许可协议 Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+来源为 three.js 示例中的 ferrari.glb，由 looeee 引入并转换为 Draco 压缩的 glTF。
+https://github.com/mrdoob/three.js/pull/14843
+https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/ferrari.glb
+Git blob 435197c5f9b56e08c114505ee019dedbc3d033a3
+原作链接现已失效。授权依据为 three.js 社区贡献者 fraguada 整理的模型许可记录。
+https://github.com/mrdoob/three.js/issues/23089#issuecomment-1001258942
+
+本应用将几何数据转换为移动端顶点格式，拆分车门、车轮和玻璃，按 458 Italia 侧视参考重建硬顶、后窗、后柱，补绘侧窗、制动系统和仪表，烘焙环境遮蔽，调整红色车漆及内饰材质，并加入交互和模拟仪表。上述改动由本应用制作。该模型为第三方作品，按公开外廓数据调整比例，曲面未经车厂标定。原作者及车辆制造商未参与本应用制作或为其背书。
+
+2.4 版补建胎面沟槽、翼子板徽标与格栅，调整轮拱间隙并清理重复面。
+
+Ferrari 488 GTB · 2015
+本应用在 vicent091036 的 Ferrari 458 Italia 模型（三维数据及许可见 458 Italia 条目）上衍生制作。改制模型使用 CC BY 4.0，许可链接 https://creativecommons.org/licenses/by/4.0/ 。
+参照公开资料调整前后悬、轮距及轮胎，制作双进气口、侧风道、双出排气、扩散器和部分驾驶舱细节。部分车身、灯罩、内饰和轮圈仍沿用原有结构。造型为近似重建，未经厂家核验。
+车型资料 https://www.ferrari.com/en-EN/auto/ferrari-488-gtb
+尺寸参考 https://drawingdatabase.com/ferrari-488/
+
+Ferrari 488 Pista · 2018
+在本应用 488 GTB 的基础上改制，原始模型为 vicent091036 的 Ferrari 458 Italia，原作及改动详见前两项。改制模型采用 CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。
+本版重建 S 形风道、前分流器、侧进气、尾翼和后扩散器。车门、玻璃、轮组和大部分座舱沿用 488 GTB。曲面及前后悬为估算，未经车厂核验。
+车型资料 https://www.ferrari.com/en-EN/auto/ferrari-488-pista
+
+展厅环境和反射贴图
+
+Studio Small 08  ·  Sergej Majboroda
+https://polyhaven.com/a/studio_small_08
+
+Modern Buildings 2  ·  Alexander Scholten
+https://polyhaven.com/a/modern_buildings_2
+
+Poly Haven 以 CC0 1.0 公开。应用做了曝光调整、降采样、柔焦和光照混合。
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+日产 GT-R R35（2025 Premium edition）及 Skyline GT-R R34（1999 V·spec）分别按日规车型尺寸、参考照片重建车身和右舵座舱。两车的油量、水温及中控页面仅作示意，指针按表盘范围显示。前后悬分配和局部曲面为估算，未使用原厂 CAD 或实车扫描。
+
+其余 52 款使用逐车尺寸与参数化曲面建模。点按车型名称可查看所选年款及参考数据。模型、仪表及声浪未获厂商认证。
+
+458 Italia、488 GTB 和 488 Pista 补绘的左侧水温、油压及油量等图形仅作示意。车速取自当前所选输入，转速和挡位由应用模拟。
+
+# 实车录音与改编说明
+
+录音来自 Wikimedia Commons，许可见各条目。保留原作者署名。实录片段已剪辑、转为 44.1 kHz 单声道、调整音量并淡入淡出。联动声浪另外截取短段，交叉淡化、按模拟转速变速，并叠加合成声。下列转速依据频谱估算，未经转速表同步校准。
+
+各段实录、循环片段和包含该录音的改编音频沿用相应原作许可。授权限音频，作者与车厂没有为本应用背书。原始资料中的文件大小和校验值指来源原件。
+
+### Honda F20C（2002 年款）
+
+本田 F20C 机舱录音，采集设备为 Audio-Technica Proformance P735。可对应搭载 F20C 的 S2000。建议选段为 43.10–55.30 秒或 109.50–128.00 秒。
+
+- Tyler Riddle 授权使用 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。
+- 来源为 [2002-Honda-F20C.ogg](<https://commons.wikimedia.org/wiki/File:2002-Honda-F20C.ogg>)
+- `honda-f20c.ogg`，137.073 秒，48000 Hz，2 声道，4,197,938 字节。
+- SHA-256 `aed190fa3717cdc922809da0b4a2b4d0eb11c505e3457bd0cc9b5d175025f7c2`
+
+- 实录选段 43.1 至 55.3 秒，循环素材取自 49.66 至 50.26 秒，参考转速约 6250 rpm。
+
+### Mercedes-Benz SLS AMG（2010 年款）
+
+2010 年古德伍德速度节爬坡赛起步。建议选段为 0.85–4.50 秒。
+
+- Edvvc 授权使用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- 来源为 [Mercedes-Benz SLS AMG.ogg](<https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG.ogg>)
+- `sls-amg.ogg`，9.417 秒，44100 Hz，2 声道，233,748 字节。
+- SHA-256 `a515bc2834a5cf30251496bd361c1a160ee9d4e440daf4006e655dd35d9b34bf`
+
+- 实录选段 0.85 至 4.5 秒，循环素材取自 2.47 至 2.99 秒，参考转速约 5110 rpm。
+
+### Maserati GranTurismo S
+
+V8 发动机启动、升转、怠速。不能标注为 GranTurismo MC。建议选段为 4.00–8.75 秒怠速和 9.00–11.00 秒升转。
+
+- lmartins 授权使用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- 来源为 [Maserati GranTurismo S Exhaust.ogg](<https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_S_Exhaust.ogg>)，另见 [Freesound 原作](https://freesound.org/people/lmartins/sounds/465453/)。
+- `granturismo-s.ogg`，66.175 秒，44100 Hz，1 声道，534,741 字节。
+- SHA-256 `7027c8744b18965a5a78aaa7249f00f92ebd438e56fd489388ca93f2ae6e2d88`
+
+- 实录选段 4 至 11 秒，循环素材取自 4.35 至 7.72 秒，参考转速约 836 rpm。
+
+### Ferrari 458 Italia（2010 年款）
+
+2010 年古德伍德速度节爬坡赛起步。458 使用自然吸气发动机，不能标注为 488。建议选段为 0.45–5.30 秒。
+
+- Edvvc 授权使用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- 来源为 [Ferrari 458 Italia.ogg](<https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia.ogg>)
+- `ferrari-458.ogg`，11.638 秒，44100 Hz，2 声道，277,779 字节。
+- SHA-256 `d98951caaa3de712e59b13d4d1eb0472795a3cbfbf9d990b28711cd8c93891da`
+
+- 实录选段 0.45 至 5.3 秒，循环素材取自 3.93 至 4.85 秒，参考转速约 8760 rpm。
+
+### Lamborghini Gallardo LP570-4 Superleggera（2010 年款）
+
+2010 年古德伍德速度节爬坡赛起步。不能标注为 Huracán。建议选段为 1.05–3.45 秒。
+
+- Edvvc 授权使用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- 来源为 [Lamborghini Gallardo LP570-4 Superleggera.ogg](<https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_LP570-4_Superleggera.ogg>)
+- `gallardo-lp570.ogg`，9.536 秒，44100 Hz，2 声道，232,217 字节。
+- SHA-256 `4a932fa89d4b36a84250dce0c13ca6c1da3fcb18285fc397c920304d085321b6`
+
+- 实录选段 1.05 至 3.45 秒，循环素材取自 1.77 至 2.02 秒，参考转速约 6830 rpm。
+
+### Lamborghini Aventador LP700-4（2011 年款）
+
+2011 年古德伍德速度节爬坡赛通过录音。仅对应 LP700-4，不能标注为 SVJ 或 Revuelto。建议选段为 1.95–4.35 秒。
+
+- Edvvc 授权使用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- 来源为 [Lamborghini Aventador LP700-4 (2011).ogg](<https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP700-4_(2011).ogg>)
+- `aventador-lp700.ogg`，7.968 秒，44100 Hz，2 声道，262,449 字节。
+- SHA-256 `6dafc96c2d3daa42c1709212baa1c868caacc404ce00418759a12947e9cbdad6`
+
+- 实录选段 1.95 至 4.35 秒，循环素材取自 2.74 至 3.46 秒，参考转速约 6740 rpm。
+
+
+### 日产 Nissan GT-R R35（VR38DETT 同代实录）
+
+2009 款 GT-R SpecV 在古德伍德速度节起步，2009 年 7 月 3 日由 Edvvc 录制。车库选用 2025 年款 Premium edition 的车身与传动比。实录车辆与该车同属 R35 车系、同用 VR38DETT，年款、排气和标定有差异。
+
+- Edvvc 授权使用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，该录音的剪辑、采样与混合音频亦遵循 CC BY-SA 3.0。
+- 来源为 [Nissan GT-R SpecV.ogg](https://commons.wikimedia.org/wiki/File:Nissan_GT-R_SpecV.ogg)。
+- 原件 7.601 秒，44100 Hz，双声道，189,136 字节。
+- SHA-256 `496536debb72d6d540914cc330db43567fc64b85e8e7dd892d6d1dcee3051a60`
+- 实录试听取 0–4.15 秒，削减低频风噪、归一化并作淡入淡出。另截取 0.15–0.55、1.10–1.54、1.74–2.30 秒三个转速带，矫正音高变化、均衡响度、交叉淡化循环，参考转速分别为 1860、3950、6030 rpm。随转速连续混合采样和合成声，保留模拟涡轮、收油及换挡响应。
+
+
+### 日产 Nissan Skyline GT-R R34 V-Spec（RB26DETT）
+
+原作 Nissan Skyline GT-R R34 V-Spec - Raw Sound | 4K，由 Matteo Torrisi Officina Del Pilota 于 2021 年 12 月 5 日发布。仅使用开场发动机声音。原作标明 R34 V-Spec，未说明生产年份和改装情况。
+
+- [原作者视频](https://www.youtube.com/watch?v=GWgYGT9IM4E) 和 [Wikimedia Commons 音频](https://commons.wikimedia.org/wiki/Special:Redirect/page/203177745)。
+- Matteo Torrisi Officina Del Pilota，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。Commons 文件页标注待独立许可复核，[Openverse](https://api.openverse.org/v1/audio/99b9c623-e2e9-4687-9d95-fdf78e76fade/) 的索引也标注 CC BY 3.0。
+- 原件约 247 秒，48000 Hz，双声道，4,013,337 字节。
+- SHA-256 `bc718ee16f4c967cb506d22f3772c26ca71eda09d10d5fa1ab654baad84f1413`
+- 试听选取 0.17–9.12 秒，重采样、降风噪、归一化、淡入淡出。另取 4.12–4.80、1.68–2.85、6.24–7.47 秒，矫正音高变化、均衡响度、交叉淡化循环。参考转速分别为 3040、3870、5190 rpm，随模拟转速混合三组实录和合成声。
+
+### 日产两车的自选录音
+
+如设置本地 WAV，系统保留所选片段的处理结果，按用户输入的实际转速改变音高。只在相近转速混合本地录音。实录试听列表仍播放上述公开来源，不会把本地录音加入公共素材库。
+
+信号灯点位 © OpenStreetMap 贡献者
+https://www.openstreetmap.org/copyright
+点位库按 Open Database License 1.0（ODbL）提供
+https://opendatacommons.org/licenses/odbl/1-0/
+
+中国区域内标注 highway=traffic_signals 的节点，由 Overpass API 离线提取、坐标去重并按纬度排序。快照中有 94,343 个不同坐标。同一路口可能包含多组信号灯，也有路口没有标注。点位不含灯色、绿灯周期、读秒或车道信息。地图仅供个人参考。
+
+数据文件位于 APK 内 assets/guide/signals.bin。前 4 字节为 ASCII OSM1，接下来的大端 32 位整数为记录数。之后每条记录依次用两个大端有符号 32 位整数存储 WGS84 纬度与经度，单位为千万分之一度。衍生点位数据与应用代码的许可相互独立。
+
+性能测速
+七个数字由 Kokoro-82M 预置普通话女声离线生成，五十、一百用 zf_xiaoni，其余数字用 zf_xiaoxiao，后期处理静音、音色和响度。模型发布许可为 Apache 2.0。仅音频成品内置于应用，未随应用分发模型或音色权重。
+https://huggingface.co/hexgrad/Kokoro-82M
+详见 试听/声音来源与许可.md 和 试听/LICENSE-2.0.txt。
+短促倒计时声和就绪双响均为本项目自行合成的计时音效。视频画面录自安卓模拟器，回放音效由应用样本配入。
+
+日产外形重建补充参考
+2025 GT-R Premium 日规参数
+https://www-asia.nissan-cdn.net/content/dam/Nissan/jp/vehicles/gt-r/2403/pdf/gt-r_2403_specsheet_0001.pdf
+日产日本 GT-R 官方图库，同外形改款细节
+https://www3.nissan.co.jp/vehicles/old/gt-r_r35_2403/gallery.html
+https://www-asia.nissan-cdn.net/content/dam/Nissan/jp/vehicles/gt-r/2303/gallery/gt-r_2303_gallery_cs1_11.jpg
+https://www-asia.nissan-cdn.net/content/dam/Nissan/jp/vehicles/gt-r/2303/gallery/gt-r_2303_gallery_cs1_13.jpg
+https://www-asia.nissan-cdn.net/content/dam/Nissan/jp/vehicles/gt-r/2303/gallery/gt-r_2303_gallery_cs1_14.jpg
+https://www-asia.nissan-cdn.net/content/dam/Nissan/jp/vehicles/gt-r/2303/gallery/gt-r_2303_gallery_cs1_15.jpg
+https://www-asia.nissan-cdn.net/content/dam/Nissan/jp/vehicles/gt-r/2303/gallery/gt-r_2303_gallery_cs1_16.jpg
+https://www-asia.nissan-cdn.net/content/dam/Nissan/jp/vehicles/gt-r/2303/gallery/gt-r_2303_gallery_cs1_17.jpg
+https://www-asia.nissan-cdn.net/content/dam/Nissan/jp/vehicles/gt-r/2403/exterior/gt-r_2403_exterior_02.jpg
+1999 年 V·spec 规格和车尾
+https://www.goo-net.com/catalog/NISSAN/SKYLINE/1501419/
+https://catalogphoto.goo-net.com/carphoto/10151010_199901bk.jpg
+日产博物馆同代 V·spec II，早期款机盖、包围和灯具存在差异
+https://www.nissan-global.com/EN/HERITAGE_COLLECTION/280_skyline_gt-r_v-spec_ii.html
+Drawing Database 同代视图仅用于侧面比例比对，包含不同年份和改装车型
+https://drawingdatabase.com/nissan-gt-r/
+https://drawingdatabase.com/nissan-skyline-r34-gt-r-2001/
+未将上述照片和参考图打入应用或贴在车身上。车型名称和标志归各自权利人所有。模型为手工曲面重建，轮廓、车灯、座舱与真车仍可能有差异。
