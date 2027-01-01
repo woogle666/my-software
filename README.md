@@ -18,11 +18,11 @@
 
 [**下载 APK · 24.7 MB**](https://github.com/woogle666/my-software/releases/download/honda-v2.7.0/Honda-Super-Toolbox-2.7.0.apk)　·　[安装与使用教程](https://github.com/woogle666/my-software/tree/main/android/honda-toolbox)　·　[版本说明](https://github.com/woogle666/my-software/releases/tag/honda-v2.7.0)
 
-**57 款车型 · 8 款实车录音 · 7 项 GPS 测速**。在日产 GT-R R35 和 Skyline GT-R R34 之间切换，听两代车的声浪，或进入右舵座舱观察模拟换挡。
+**57 款车型 · 8 款实车录音 · 7 项 GPS 测速**。选一辆法拉利 488 Pista，在驾驶位观察模拟换挡，体验随车速变化的声浪。
 
 > **播放前先调低系统媒体音量。** 声浪音量和随速音量默认均为 100%。首次升级时，旧版保存的 30% 会改为 100%，其他音量值保留。
 
-![Ferrari 488 Pista 外观与座舱 · Android 模拟器](android/honda-toolbox/v2.4.0/garage.jpg)
+![Ferrari 488 Pista · V2.7.0 GPS 车速刻度与随速音量 · 模拟器输入](android/honda-toolbox/v2.7.0/speed.png)
 
 ## Windows · 按用途选工具
 
