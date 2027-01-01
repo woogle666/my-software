@@ -22,7 +22,7 @@
 
 > **播放前先调低系统媒体音量。** 声浪音量和随速音量默认均为 100%。首次升级时，旧版保存的 30% 会改为 100%，其他音量值保留。
 
-![GPS 车速刻度与声浪音量](android/honda-toolbox/v2.7.0/gps.jpg)
+![Ferrari 488 Pista 外观与座舱 · Android 模拟器](android/honda-toolbox/v2.4.0/garage.jpg)
 
 ## Windows · 按用途选工具
 
